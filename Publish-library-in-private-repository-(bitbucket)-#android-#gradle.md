@@ -85,3 +85,6 @@ ___
 >> The folder path (Windows): `C:\Users\{username}\AppData\Local\Temp`
 >>
 >> (The absolute path can be found in the debug log)
+
+### Resources
+[GIT AS A SECURE PRIVATE MAVEN REPOSITORY](http://jeroenmols.com/blog/2016/02/05/wagongit/)
