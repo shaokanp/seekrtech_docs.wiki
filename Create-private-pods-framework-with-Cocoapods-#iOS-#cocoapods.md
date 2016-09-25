@@ -1,9 +1,9 @@
-The general steps of creating a customized pod framework is
-1. Create an iOS framework for the Modularize
-2. Create a .podspec file contains the pod information
-3. Upload the pod framework to a remote repository
-4. Create a private repo to host all of your private pod specs (first time only)
-5. Add Podfile dependency in the project you like to use your framework
+The general steps of creating a customized pod framework:  
+1. Create an iOS framework for the Modularize  
+2. Create a .podspec file contains the pod information  
+3. Upload the pod framework to a remote repository  
+4. Create a private repo to host all of your private pod specs (first time only)  
+5. Add Podfile dependency in the project you like to use your framework  
 
 ## Steps
 ### 1. Modularize your code into a stand-alone framework
