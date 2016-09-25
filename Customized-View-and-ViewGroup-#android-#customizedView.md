@@ -120,7 +120,7 @@ We will introduce how to customize a view and viewgroup in the folloing part.
       parent.addView(myViewGroup);
       ```
 
-**Resources**
+###Resources
 [Creating a View Class](https://developer.android.com/training/custom-views/create-view.html)
 [Custom Drawing](https://developer.android.com/training/custom-views/custom-drawing.html)
 [ViewGroup Developer Guides](https://developer.android.com/reference/android/view/ViewGroup.html)
