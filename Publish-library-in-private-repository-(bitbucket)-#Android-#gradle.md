@@ -11,7 +11,7 @@ This document is recording the story about my progress of modulizing the android
 3. One nice blogger wrote the .gradle file to pull all things together.
    Please add the following codes to your project.gradle (import another .gradle file):
 
-    ```
+    ```gradle
     apply from: 'https://raw.githubusercontent.com/JeroenMols/GitAsMaven/master/publish-bitbucket.gradle'
     ```
 
@@ -19,7 +19,7 @@ This document is recording the story about my progress of modulizing the android
 
 4. Create a gradle.properties file within your library folder with the following parameters:
 
-    ```
+    ```gradle
     ARTIFACT_VERSION=<version_here>
     ARTIFACT_NAME=<libraryname_here>
     ARTIFACT_PACKAGE=<packagename_here>
@@ -30,14 +30,14 @@ This document is recording the story about my progress of modulizing the android
 
 5. Create a local.properties file in the root of your project with the following parameters:
 
-    ```
+    ```gradle
     USERNAME=<username_here>
     PASSWORD=<password_here>
     ```
 
 6. Finally, Run the following command to upload a version to your Maven repository.
 
-    ```
+    ```gradle
     ./gradlew uploadArchives
     ```
 
@@ -45,7 +45,7 @@ This document is recording the story about my progress of modulizing the android
 
 7. You can add the following code to your project.gradle file:
 
-  ```
+  ```gradle
   repositories {
     jcenter()
     maven {
@@ -65,7 +65,7 @@ This document is recording the story about my progress of modulizing the android
 
 8. Congrates! You can use the following gradle dependency to import your library.
 
-  ```
+  ```gradle
   dependencies {
     compile '{user_name/team_name}:{repository_name}:{version}'
   }
@@ -76,7 +76,7 @@ ___
 > **Q&A:**
 > 1. If there is any error when you run the gradle, please use the `--info` to debug, like:
 >
->   ```
+>   ```gradle
 >   ./gradlew --info uploadArchives
 >   ```
 >
