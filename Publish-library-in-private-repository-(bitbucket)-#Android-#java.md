@@ -53,7 +53,7 @@ This document is recording the story about my progress of modulizing the android
         username USERNAME
         password PASSWORD
       }
-      url "https://api.bitbucket.org/1.0/repositories/jeroenmols/maven_repository/raw/releases"
+      url "https://api.bitbucket.org/1.0/repositories/{user_name|team_name}/{repository_name}/raw/{branch_name}"
     }
   }
   ```
