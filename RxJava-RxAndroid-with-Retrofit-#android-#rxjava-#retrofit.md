@@ -95,3 +95,7 @@ We will not introduce the Rx concept. If you want to study it, please see [here]
     FeedbackNao.getAllFeedback(project_id, user_id, user_token)
                 .subscribe(new Subscriber<FeedbackModel>(){});
     ```
+
+### Resources
+[RxJava - Tutorial](http://www.vogella.com/tutorials/RxJava/article.html)  
+[Retrofit](https://square.github.io/retrofit/)
