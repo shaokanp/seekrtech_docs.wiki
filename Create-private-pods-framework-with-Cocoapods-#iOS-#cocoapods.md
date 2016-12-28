@@ -83,13 +83,15 @@ pod repo add SeekrPodSpecs [Your Specs repo URL]
 pod repo push SeekrPodSpecs helpdesk_ios.podspec
 ```
 
+### 5. Update a new pod version
+
 Whenever there is a new version of `helpdesk_ios` specs, we can simply enter the following command to validate the new version of the spec and push to the specs repo:
 ```
 pod repo lint # use --allow-warnings to skip warnings
 pod repo push SeekrPodSpecs helpdesk_ios.podspec
 ```
 
-### 5. Use the new spec in another project
+### 6. Use the new spec in another project
 Finally, we can use our own private spec in our new project. Edit the Podfile of the project as following:
 
 ```ruby
