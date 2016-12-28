@@ -86,7 +86,7 @@ pod repo push SeekrPodSpecs helpdesk_ios.podspec
 ### 5. Update a new pod version
 
 Whenever there is a new version of `helpdesk_ios` specs, we can simply enter the following command to validate the new version of the spec and push to the specs repo:
-```
+```bash
 pod repo lint # use --allow-warnings to skip warnings
 pod repo push SeekrPodSpecs helpdesk_ios.podspec
 ```
