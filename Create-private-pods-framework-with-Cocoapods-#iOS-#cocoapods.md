@@ -76,16 +76,17 @@ git push origin master --tags
 ### 4. Create a private specs repo (first time only)
 It's time to add your Podspec to a private specs repo. If you don't have one, simply create a new repository on Github or Bitbucket. In this example, we named it `SeekrPodSpecs`.
 
-After creating the specs host repo, we can upload the newly created pod to our private sepcs repo by:
+After creating the specs host repo, we can upload the newly created pod to our private specs repo by:
 
 ```
 pod repo add SeekrPodSpecs [Your Specs repo URL]
 pod repo push SeekrPodSpecs helpdesk_ios.podspec
 ```
 
-Whenever there is a new version of `helpdesk_ios` specs, we can simply enter the following command to validate the new version of the spec:
+Whenever there is a new version of `helpdesk_ios` specs, we can simply enter the following command to validate the new version of the spec and push to the specs repo:
 ```
-pod repo lint
+pod repo lint # use --allow-warnings to skip warnings
+pod repo push SeekrPodSpecs helpdesk_ios.podspec
 ```
 
 ### 5. Use the new spec in another project
